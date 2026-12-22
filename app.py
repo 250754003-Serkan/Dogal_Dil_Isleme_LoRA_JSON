@@ -36,12 +36,12 @@ st.set_page_config(
 
 @st.cache_resource
 def model_ve_adaptor_yukle():
-    bnb_config = BitsAndBytesConfig(
-        load_in_4bit=True,
-        bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.float16,
-        bnb_4bit_use_double_quant=True,
-    )
+    # bnb_config = BitsAndBytesConfig(
+    #     load_in_4bit=True,
+    #     bnb_4bit_quant_type="nf4",
+    #     bnb_4bit_compute_dtype=torch.float16,
+    #     bnb_4bit_use_double_quant=True,
+    # )
     # tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
     if torch.cuda.is_available():
         from transformers import BitsAndBytesConfig
